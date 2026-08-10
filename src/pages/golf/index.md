@@ -12,23 +12,6 @@ showHeading: false
    <img src="/images/golf/prov1.png" alt="" />
 </picture>
 
-## Spelformer för tre eller fyra
-
-<ul class="list-group list-group-flush">
-   <li class="list-group-item">
-      <a href="/golf/spel/tre-fyra/wolf-4/" class="doc-link">Wolf (fyra spelare)</a>
-   </li>
-   <li class="list-group-item">
-      <a href="/golf/spel/tre-fyra/wolf-3/" class="doc-link">Wolf (tre spelare)</a>
-   </li>
-   <li class="list-group-item">
-      <a href="/golf/spel/tre-fyra/irish-match/" class="doc-link">Irish Match</a>
-   </li>
-   <li class="list-group-item">
-      <a href="/golf/spel/tre-fyra/rowan-match/" class="doc-link">Rowan Match</a>
-   </li>
-</ul>
-
 ## Spelformer för fyra
 
 <ul class="list-group list-group-flush">
@@ -44,6 +27,18 @@ showHeading: false
    <li class="list-group-item">
       <a href="/golf/spel/fyra/vegas/" class="doc-link">Vegas</a>
    </li>
+   <li class="list-group-item">
+      <a href="/golf/spel/tre-fyra/irish-match/" class="doc-link">Irish Match</a>
+   </li>
+   <li class="list-group-item">
+      <a href="/golf/spel/tre-fyra/rowan-match/" class="doc-link">Rowan Match</a>
+   </li>
+   <li class="list-group-item">
+      <a href="/golf/spel/fyra/sunningdale/" class="doc-link">Sunningdale</a>
+   </li>
+   <li class="list-group-item">
+      <a href="/golf/spel/tre-fyra/wolf-4/" class="doc-link">Wolf (fyra spelare)</a>
+   </li>
 </ul>
 
 ## Spelformer för tre
@@ -55,6 +50,15 @@ showHeading: false
    <li class="list-group-item">
       <a href="/golf/spel/tre/kopenhamnare/" class="doc-link">Köpenhamnare</a>
    </li>
+   <li class="list-group-item">
+      <a href="/golf/spel/tre-fyra/wolf-3/" class="doc-link">Wolf (tre spelare)</a>
+   </li>
+   <li class="list-group-item">
+      <a href="/golf/spel/tre-fyra/irish-match/" class="doc-link">Irish Match</a>
+   </li>
+   <li class="list-group-item">
+      <a href="/golf/spel/tre-fyra/rowan-match/" class="doc-link">Rowan Match</a>
+   </li>
 </ul>
 
 ## Spelformer för två
@@ -65,6 +69,9 @@ showHeading: false
    </li>
    <li class="list-group-item">
       <a href="/golf/spel/tva/medal-match/" class="doc-link">Medal match play</a>
+   </li>
+   <li class="list-group-item">
+      <a href="/golf/spel/fyra/sunningdale/" class="doc-link">Sunningdale</a>
    </li>
 </ul>
 
