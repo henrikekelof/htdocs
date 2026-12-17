@@ -51,6 +51,9 @@ showHeading: false
       <a href="/golf/spel/tre/kopenhamnare/" class="doc-link">Köpenhamnare</a>
    </li>
    <li class="list-group-item">
+      <a href="/golf/spel/tre/the-kings-honors/" class="doc-link">The King's Honors</a>
+   </li>
+   <li class="list-group-item">
       <a href="/golf/spel/tre-fyra/wolf-3/" class="doc-link">Wolf (tre spelare)</a>
    </li>
    <li class="list-group-item">
@@ -103,6 +106,12 @@ showHeading: false
 ## Övrigt
 
 <ul class="list-group list-group-flush">
+   <li class="list-group-item">
+      <a href="/golf/hcp/" class="doc-link">Handicapkalkylator</a>
+   </li>
+   <li class="list-group-item">
+      <a href="/golf/trackmanbanor/" class="doc-link">Trackmanbanor</a>
+   </li>
    <li class="list-group-item">
       <a href="/golf/bet/nassau/" class="doc-link">Nassau (betting)</a>
    </li>

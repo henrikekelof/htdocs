@@ -4,6 +4,7 @@
    "version": "0.0.1",
    "scripts": {
       "lint": "prettier -c . && eslint .",
+      "test": "node --test",
       "dev": "astro dev",
       "build": "astro build",
       "preview": "astro preview",
@@ -11,15 +12,16 @@
    },
    "dependencies": {
       "astro": "^5.14.5",
-      "astro-compress": "^2.3.8"
+      "astro-compress": "^2.3.8",
+      "bootstrap": "^5.3.8"
    },
    "devDependencies": {
-      "eslint": "^9.37.0",
       "@eslint/eslintrc": "^3.3.1",
       "@eslint/js": "^9.37.0",
+      "colorjs.io": "^0.4.5",
+      "eslint": "^9.37.0",
       "prettier": "^3.6.2",
       "prettier-plugin-astro": "^0.14.1",
-      "sass-embedded": "^1.93.2",
-      "colorjs.io": "^0.4.5"
+      "sass-embedded": "^1.93.2"
    }
 }

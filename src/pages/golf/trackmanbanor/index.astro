@@ -1,0 +1,295 @@
+---
+import trackmanData from '../../../assets/data/trackman-courses.json';
+import Golf from '../../../templates/Golf.astro';
+
+const courses = trackmanData.courses;
+const formatter = new Intl.NumberFormat('sv-SE');
+const fetchedAt = new Intl.DateTimeFormat('sv-SE', {
+   dateStyle: 'long',
+}).format(new Date(trackmanData.fetchedAt));
+const dateFormatter = new Intl.DateTimeFormat('sv-SE', {
+   dateStyle: 'medium',
+});
+
+const tagLabels = {
+   JuniorTee: 'Junior tee',
+   Links: 'Links',
+   Par3Course: 'Par 3',
+   TourVenue: 'Tourbana',
+   VirtualGolf3: 'Virtual Golf 3',
+};
+
+const tagCounts = courses.reduce((counts, course) => {
+   course.tags.forEach((tag) => {
+      counts[tag] = (counts[tag] || 0) + 1;
+   });
+
+   return counts;
+}, {});
+
+const tagOptions = Object.keys(tagLabels)
+   .filter((tag) => tagCounts[tag])
+   .map((tag) => ({
+      tag,
+      label: tagLabels[tag],
+      count: tagCounts[tag],
+   }));
+
+const difficultyOptions = [
+   ...new Set(courses.map((course) => course.difficulty)),
+]
+   .sort((a, b) => a - b)
+   .map((difficulty) => ({
+      difficulty,
+      label: `${difficulty} av 5 (${formatter.format(
+         courses.filter((course) => course.difficulty === difficulty).length
+      )})`,
+   }));
+
+const playedCount = courses.filter((course) => course.played).length;
+const unplayedCount = courses.length - playedCount;
+const newestCourse = courses.reduce((newest, course) =>
+   course.addedAt > newest.addedAt ? course : newest
+);
+
+function imageUrl(url, width, quality = 75) {
+   return `https://www.trackman.com/_next/image?url=${encodeURIComponent(url)}&w=${width}&q=${quality}`;
+}
+
+function formatLength(course) {
+   return `${formatter.format(course.lengthMeters)} m / ${formatter.format(
+      course.lengthYards
+   )} yd`;
+}
+
+function formatDate(date) {
+   return dateFormatter.format(new Date(date));
+}
+---
+
+<Golf
+   indexing={false}
+   title="Trackmanbanor"
+   frontmatter={{
+      title: 'Trackmanbanor',
+      description:
+         'Lista över Trackmans simulatorbanor med plats, par, längd, svårighet och bild.',
+   }}
+   url="/golf/trackmanbanor/"
+>
+   <section
+      class="trackman-courses"
+      lang="sv"
+      data-trackman-courses
+      data-total={courses.length}
+   >
+      <div class="trackman-courses__intro">
+         <p>
+            En sökbar lista över Trackmans simulatorbanor med plats, par, längd,
+            svårighet och bild.
+         </p>
+
+         <dl class="trackman-courses__stats">
+            <div>
+               <dt>Banor</dt>
+               <dd>{formatter.format(courses.length)}</dd>
+            </div>
+            <div>
+               <dt>Spelade</dt>
+               <dd>{formatter.format(playedCount)}</dd>
+            </div>
+            <div>
+               <dt>Ospelade</dt>
+               <dd>{formatter.format(unplayedCount)}</dd>
+            </div>
+            <div>
+               <dt>Senast tillagd</dt>
+               <dd>{formatDate(newestCourse.addedAt)}</dd>
+            </div>
+         </dl>
+
+         <p class="trackman-courses__source">
+            Data hämtad {fetchedAt} från
+            <a href={trackmanData.sourceUrl}>Trackmans kurssida</a>.
+         </p>
+      </div>
+
+      <div class="trackman-courses__controls">
+         <label class="form-label">
+            Sök bana eller plats
+            <input
+               class="form-control mt-1"
+               type="search"
+               autocomplete="off"
+               placeholder="Pebble, Sweden, links..."
+               data-trackman-search
+            />
+         </label>
+
+         <label class="form-label">
+            Typ
+            <select class="form-select mt-1" data-trackman-tag>
+               <option value="">Alla typer</option>
+               {
+                  tagOptions.map((option) => (
+                     <option value={option.tag}>
+                        {option.label} ({formatter.format(option.count)})
+                     </option>
+                  ))
+               }
+            </select>
+         </label>
+
+         <label class="form-label">
+            Spelstatus
+            <select class="form-select mt-1" data-trackman-played>
+               <option value="">Alla banor</option>
+               <option value="false">Ospelade</option>
+               <option value="true">Spelade</option>
+               <option value="updated">Uppdaterade tidigare spelade</option>
+            </select>
+         </label>
+
+         <label class="form-label">
+            Svårighet
+            <select class="form-select mt-1" data-trackman-difficulty>
+               <option value="">Alla nivåer</option>
+               {
+                  difficultyOptions.map((option) => (
+                     <option value={option.difficulty}>{option.label}</option>
+                  ))
+               }
+            </select>
+         </label>
+
+         <label class="form-label">
+            Sortering
+            <select class="form-select mt-1" data-trackman-sort>
+               <option value="name-asc">Namn A-Ö</option>
+               <option value="added-desc">Nyast tillagd</option>
+               <option value="added-asc">Äldst tillagd</option>
+               <option value="length-desc">Längst först</option>
+               <option value="par-desc">Högst par först</option>
+               <option value="difficulty-desc">Svårast först</option>
+            </select>
+         </label>
+      </div>
+
+      <p class="trackman-courses__result" role="status" data-trackman-summary>
+         Visar alla {formatter.format(courses.length)} banor.
+      </p>
+
+      <div class="trackman-course-grid" data-trackman-list>
+         {
+            courses.map((course) => {
+               const searchText = [
+                  course.name,
+                  course.location,
+                  `${course.difficulty} av 5`,
+                  course.played ? 'spelad' : 'ospelad',
+                  course.tags.map((tag) => tagLabels[tag]).join(' '),
+               ]
+                  .join(' ')
+                  .toLowerCase();
+
+               return (
+                  <article
+                     class="trackman-course-card"
+                     data-trackman-card
+                     data-name={course.name}
+                     data-par={course.par}
+                     data-length={course.lengthMeters}
+                     data-difficulty={course.difficulty}
+                     data-played={String(course.played)}
+                     data-updated={String(
+                        course.playedBeforeUpdate && !course.played
+                     )}
+                     data-added-at={course.addedAt}
+                     data-tags={course.tags.join(' ')}
+                     data-search={searchText}
+                  >
+                     <div class="trackman-course-card__image">
+                        <img
+                           src={imageUrl(course.imageUrl, 640, 80)}
+                           srcset={`${imageUrl(course.imageUrl, 640, 75)} 640w, ${imageUrl(course.imageUrl, 750, 75)} 750w, ${imageUrl(course.imageUrl, 1080, 75)} 1080w`}
+                           sizes="(min-width: 1000px) 31vw, (min-width: 700px) 47vw, 100vw"
+                           loading="lazy"
+                           width="640"
+                           height="360"
+                           alt=""
+                        />
+                     </div>
+
+                     <div class="trackman-course-card__body">
+                        <div class="trackman-course-card__heading">
+                           <h2>{course.name}</h2>
+                           <span
+                              class:list={[
+                                 'trackman-course-card__status',
+                                 course.played &&
+                                    'trackman-course-card__status--played',
+                              ]}
+                           >
+                              {course.played ? 'Spelad' : 'Ospelad'}
+                           </span>
+                        </div>
+                        <p>{course.location}</p>
+                        {course.playedBeforeUpdate && !course.played && (
+                           <p>Ny version av tidigare spelad bana</p>
+                        )}
+
+                        <dl class="trackman-course-card__facts">
+                           <div>
+                              <dt>Par</dt>
+                              <dd>{course.par}</dd>
+                           </div>
+                           <div>
+                              <dt>Längd</dt>
+                              <dd>{formatLength(course)}</dd>
+                           </div>
+                           <div>
+                              <dt>Svårighet</dt>
+                              <dd>{course.difficulty} av 5</dd>
+                           </div>
+                           <div>
+                              <dt>Tillagd</dt>
+                              <dd>{formatDate(course.addedAt)}</dd>
+                           </div>
+                           {course.version && (
+                              <div>
+                                 <dt>Version</dt>
+                                 <dd>{course.version}</dd>
+                              </div>
+                           )}
+                           {course.updateDetectedAt && (
+                              <div>
+                                 <dt>Uppdatering upptäckt</dt>
+                                 <dd>{formatDate(course.updateDetectedAt)}</dd>
+                              </div>
+                           )}
+                        </dl>
+
+                        {course.tags.length > 0 && (
+                           <ul
+                              class="trackman-course-card__tags"
+                              aria-label="Bantyper"
+                           >
+                              {course.tags.map((tag) => (
+                                 <li>{tagLabels[tag]}</li>
+                              ))}
+                           </ul>
+                        )}
+                     </div>
+                  </article>
+               );
+            })
+         }
+      </div>
+
+      <p class="trackman-courses__empty" data-trackman-no-results hidden>
+         Inga banor matchar filtren.
+      </p>
+   </section>
+
+   <script src="../../../assets/js/golf/trackman-courses.js"></script>
+</Golf>

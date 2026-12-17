@@ -1,0 +1,1690 @@
+{
+   "sourceFile": "trackman_ospelade_banor.csv",
+   "importedAt": "2026-09-17T14:27:44.907Z",
+   "courses": [
+      {
+         "id": "Q291cnNlCmRhYmVsc2Nyb3NzOjEuNC41",
+         "name": "Abel's Crossing"
+      },
+      {
+         "id": "Q291cnNlCmR0aGVyZXRyZWF0YWJ1ZGhhYmk6MS4zLjk=",
+         "name": "Abu Dhabi Golf Club - National Course"
+      },
+      {
+         "id": "Q291cnNlCmRhY2hpbWVybWFpbjoxLjIuMjA=",
+         "name": "Achimer Golfclub 18-hole course"
+      },
+      {
+         "id": "Q291cnNlCmRhY2hpbWVyOWhvbGU6MS4zLjE3",
+         "name": "Achimer Golfclub 9-hole course"
+      },
+      {
+         "id": "Q291cnNlCmRhZGxpbmd0b25fZ3JhZHVhdGU6MS4wLjIx",
+         "name": "Adlington Golf Centre - The Graduate"
+      },
+      {
+         "id": "Q291cnNlCmRha3VyZXlyYXI6MS4zLjU=",
+         "name": "Akureyri Golf Club "
+      },
+      {
+         "id": "Q291cnNlCmRhbGJhbnk6NC41LjI=",
+         "name": "Albany GC"
+      },
+      {
+         "id": "Q291cnNlCmRhcGhyb2RpdGVoaWxsczo0LjQuMA==",
+         "name": "Aphrodite Hills PGA National Golf Course"
+      },
+      {
+         "id": "Q291cnNlCmRhdWd1c3RhbXVuaWNpcGFsbG9vcDo0LjQuNQ==",
+         "name": "Augusta Municipal - The Loop"
+      },
+      {
+         "id": "Q291cnNlCmRhdXJvcmFpbnRlcm5hdGlvbmFsOjEuMi4xMw==",
+         "name": "Aurora International"
+      },
+      {
+         "id": "Q291cnNlCmRiYWhpYWJlYWNoOjEuMS4yNg==",
+         "name": "Bahia Beach Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRiYWtlcnNiYXk6MS41Ljc=",
+         "name": "Bakers Bay Golf & Ocean Club"
+      },
+      {
+         "id": "Q291cnNlCmRiYWxseWJ1bmlvbjo1LjIuMQ==",
+         "name": "Ballybunion - Old Course"
+      },
+      {
+         "id": "Q291cnNlCmRiYWxseW5lZXR5OjEuMi40",
+         "name": "Ballyneety"
+      },
+      {
+         "id": "Q291cnNlCmRiYW5kb25wcmVzZXJ2ZTo0LjUuMg==",
+         "name": "Bandon Preserve"
+      },
+      {
+         "id": "Q291cnNlCmRiYW5kb250cmFpbHM6NC41LjM=",
+         "name": "Bandon Trails"
+      },
+      {
+         "id": "Q291cnNlCmRiYXJuYm91Z2xlYm91Z2xlcnVuOjEuMS4y",
+         "name": "Barnbougle, Bougle Run"
+      },
+      {
+         "id": "Q291cnNlCmRiYXJzZWJhY2twaW5lOjEuMS44",
+         "name": "Barsebäck Golf & Country Club, Pine Course"
+      },
+      {
+         "id": "Q291cnNlCmRiYXloYXJib3JfbGlua3NxdWFycnk6MS40LjE2",
+         "name": "Bay Harbor  - Links/Quarry"
+      },
+      {
+         "id": "Q291cnNlCmRiYXloYXJib3JfcHJlc2VydmVsaW5rczoxLjEuMTM=",
+         "name": "Bay Harbor - Preserve/Links"
+      },
+      {
+         "id": "Q291cnNlCmRiYXloYXJib3JfcXVhcnJ5cHJlc2VydmU6MS4xLjE1",
+         "name": "Bay Harbor - Quarry/Preserve"
+      },
+      {
+         "id": "Q291cnNlCmRiYXlvdW9ha3Nzb3V0aDo0LjEuNQ==",
+         "name": "Bayou Oaks South"
+      },
+      {
+         "id": "Q291cnNlCmRiZWFybGFrZXNsYWtlczoxLjMuMw==",
+         "name": "Bear Lakes CC Lakes Course"
+      },
+      {
+         "id": "Q291cnNlCmRiZWx0b253b29kczoxLjEuNA==",
+         "name": "Belton Woods Resort - Lakes Course"
+      },
+      {
+         "id": "Q291cnNlCmRiZXJuYXJkdXNnb2xmOjQuMy4y",
+         "name": "Bernardus Golf"
+      },
+      {
+         "id": "Q291cnNlCmRiZXJuYXJkdXNnb2xmc29saGVpbTo0LjEuMw==",
+         "name": "Bernardus Golf – Solheim Cup Edition"
+      },
+      {
+         "id": "Q291cnNlCmRiZXRoZXNkYToxLjUuMjk=",
+         "name": "Bethesda CC"
+      },
+      {
+         "id": "Q291cnNlCmRiaWdza3k6MS4yLjI=",
+         "name": "Big Sky Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRibGFja2Rlc2VydDo0LjUuNA==",
+         "name": "Black Desert Resort"
+      },
+      {
+         "id": "Q291cnNlCmRibGFja3dhdGVyOjEuMC40MA==",
+         "name": "Black Water Links"
+      },
+      {
+         "id": "Q291cnNlCmRibGFja2hhd2tmYWxsczoxLjUuOA==",
+         "name": "Blackhawk CC - Falls Course"
+      },
+      {
+         "id": "Q291cnNlCmRibGFpbnJvZToxLjIuMw==",
+         "name": "Blainroe Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRib2JieWpvbmVzcmVkOjEuMS41",
+         "name": "Bobby Jones Azalea Golf Course"
+      },
+      {
+         "id": "Q291cnNlCmRib2JieWpvbmVzd2hpdGU6MS4xLjg=",
+         "name": "Bobby Jones Magnolia Golf Course"
+      },
+      {
+         "id": "Q291cnNlCmRib2lzZGFybG9uaGVhdGg6MS4yLjIw",
+         "name": "Bois D'Arlon Heath Course"
+      },
+      {
+         "id": "Q291cnNlCmRib2lzZGFybG9ucGFyazoxLjIuNg==",
+         "name": "Bois D'Arlon Park Course"
+      },
+      {
+         "id": "Q291cnNlCmRib25hcmlrb2dlbjo0LjUuMg==",
+         "name": "Bonarikogen Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRib25kaGF5Z2M6MS4yLjk=",
+         "name": "Bondhay Golf Club Devonshire Course"
+      },
+      {
+         "id": "Q291cnNlCmRib25uZ29kZXNiZXJnOjEuNC4xNg==",
+         "name": "Bonn Godesberg"
+      },
+      {
+         "id": "Q291cnNlCmRicmlja2hhbXB0b246MS4yLjU=",
+         "name": "Brickhampton Court Golf Complex - Spa Course"
+      },
+      {
+         "id": "Q291cnNlCmRicm9ja2V0aGFsbHBhbG1lcnN0b246NC4zLjE=",
+         "name": "Brocket Hall Palmerston"
+      },
+      {
+         "id": "Q291cnNlCmRicm9tc2dyb3ZlZ2M6MS4yLjM=",
+         "name": "Bromsgrove Golf Centre "
+      },
+      {
+         "id": "Q291cnNlCmRicnVja21hbm5zaG9mOjEuMi4y",
+         "name": "Bruckmannshof Golfclubb"
+      },
+      {
+         "id": "Q291cnNlCmRicm9uZGJ5OjQuNi4w",
+         "name": "Brøndby Golfklub"
+      },
+      {
+         "id": "Q291cnNlCmRieW5lc2V0OjEuMS4z",
+         "name": "Byneset Golf North Course"
+      },
+      {
+         "id": "Q291cnNlCmRiYXN0YWRuZXdjb3Vyc2U6MS4yLjg=",
+         "name": "Båstad Golfklubb New Course"
+      },
+      {
+         "id": "Q291cnNlCmRjYWJvdGNpdHJ1c2Zhcm1zcm9vc3Q6NC4xMC40",
+         "name": "Cabot Citrus Farms Roost"
+      },
+      {
+         "id": "Q291cnNlCmRjYWJvdGNpdHJ1c2Zhcm1zc3F1ZWV6ZTo0LjUuMQ==",
+         "name": "Cabot Citrus Farms The Squeeze"
+      },
+      {
+         "id": "Q291cnNlCmRwZ2FjYXRhbHVueWF0b3VyOjEuMS4xMA==",
+         "name": "Camiral Golf Tour Course"
+      },
+      {
+         "id": "Q291cnNlCmRjYW5vZWJyb29rOjEuMS4z",
+         "name": "Canoe Brook Country Club"
+      },
+      {
+         "id": "Q291cnNlCmRjYXJ0b25ob3VzZW1vbnRnb21lcmllOjEuMS40",
+         "name": "Carton House Montgomerie Course"
+      },
+      {
+         "id": "Q291cnNlCmRjaGVyb2tlZW5vcnRoOjEuMS4yMg==",
+         "name": "Cherokee Town and Country Club"
+      },
+      {
+         "id": "Q291cnNlCmRjaGlsZW5vYmF5OjEuMy41",
+         "name": "Chileno Bay"
+      },
+      {
+         "id": "Q291cnNlCmRjaGltZXJhOjEuMi4xNw==",
+         "name": "Chimera Golf Club "
+      },
+      {
+         "id": "Q291cnNlCmRjbGVhcndhdGVyOjEuMS41",
+         "name": "Clearwater Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRsYWRlaGVzYToxLjIuMw==",
+         "name": "Club de Golf la Dehesa"
+      },
+      {
+         "id": "Q291cnNlCmRjbHViZGVnb2xmbGVtaXJhZ2Vhcml6b25hOjEuMy4xMQ==",
+         "name": "Club De Golf Le Mirage - Arizona"
+      },
+      {
+         "id": "Q291cnNlCmRjbHViZGVnb2xmbGVtaXJhZ2VjYXJvbGluYToxLjUuMTA=",
+         "name": "Club De Golf Le Mirage - Carolina"
+      },
+      {
+         "id": "Q291cnNlCmRjb253YXlmYXJtczoxLjkuNQ==",
+         "name": "Conway Farms GC"
+      },
+      {
+         "id": "Q291cnNlCmRjb3N0YXRlcnJhOjEuMS4xMw==",
+         "name": "CostaTerra"
+      },
+      {
+         "id": "Q291cnNlCmRjY2phY2tzb246NC41LjI=",
+         "name": "Country Club of Jackson"
+      },
+      {
+         "id": "Q291cnNlCmRjcmFpZ3JhbmNoOjEuNS43",
+         "name": "Craig Ranch"
+      },
+      {
+         "id": "Q291cnNlCmRjcnlzdGFscGluZXM6MS4yLjE1",
+         "name": "Crystal Pines"
+      },
+      {
+         "id": "Q291cnNlCmRkZWFsZ29sZmNjOjQuMy4x",
+         "name": "Deal Golf & Country Club"
+      },
+      {
+         "id": "Q291cnNlCmRkZXZpbHNpc2xhbmQ6MS40LjI=",
+         "name": "Devil's Island"
+      },
+      {
+         "id": "Q291cnNlCmRkaW5zZGFsZWdjOjEuNC42",
+         "name": "Dinsdale Golf Course"
+      },
+      {
+         "id": "Q291cnNlCmRkb2xvbWl0aToxLjIuNA==",
+         "name": "Dolomiti Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRkb25hbGRhOjQuMy40",
+         "name": "Donalda Club"
+      },
+      {
+         "id": "Q291cnNlCmRkb3JzZXQ6MS4zLjM=",
+         "name": "Dorset Golf & Country Club | Lakeland/Parkland"
+      },
+      {
+         "id": "Q291cnNlCmRkb3duc2hpcmU6MS4xLjI=",
+         "name": "Downshire Golf Complex "
+      },
+      {
+         "id": "Q291cnNlCmRkcmFtbWVuZ2s6NC41LjE=",
+         "name": "Drammen GK"
+      },
+      {
+         "id": "Q291cnNlCmRkcmF5dG9ucGFya2djOjEuMS4z",
+         "name": "Drayton Park Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRkcmlmdHdvb2Q6MS4yLjE5",
+         "name": "Driftwood Golf and Ranch Club"
+      },
+      {
+         "id": "Q291cnNlCmRkdWJzZHJlYWQ6MS4xLjQ=",
+         "name": "Dubsdread Golf Course"
+      },
+      {
+         "id": "Q291cnNlCmRkdW5sYW9naGFpcmVtaWRkbGVsb3dlcjoxLjEuNQ==",
+         "name": "Dun Laoghaire Golf Club (Middle/Lower)"
+      },
+      {
+         "id": "Q291cnNlCmRkdW5sYW9naGFpcmV1cHBlcmxvd2VyOjEuMS4z",
+         "name": "Dun Laoghaire Golf Club (Upper/Lower)"
+      },
+      {
+         "id": "Q291cnNlCmRkdW5sYW9naGFpcmV1cHBlcm1pZGRsZToxLjEuNA==",
+         "name": "Dun Laoghaire Golf Club (Upper/Middle)"
+      },
+      {
+         "id": "Q291cnNlCmRkdW5kcnVtOjEuMy41",
+         "name": "Dundrum Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRkdW5zdG9uaGFsbDoxLjIuMw==",
+         "name": "Dunston Hall "
+      },
+      {
+         "id": "Q291cnNlCmRkeWVmb3JlX2NoYXZvbl9sYWdvczoxLjIuMTY=",
+         "name": "Dye Fore Golf Course, Chavon & Lagos"
+      },
+      {
+         "id": "Q291cnNlCmRkeWVmb3JlX2xhZ29zX21hcmluYToxLjIuMTA=",
+         "name": "Dye Fore Golf Course, Lagos & Marina"
+      },
+      {
+         "id": "Q291cnNlCmRkeWVmb3JlX21hcmluYV9jaGF2b246MS4yLjU=",
+         "name": "Dye Fore Golf Course, Marina & Chavon"
+      },
+      {
+         "id": "Q291cnNlCmR3b2hhbGk6MS44LjQ=",
+         "name": "Eagle Course At Wohali"
+      },
+      {
+         "id": "Q291cnNlCmRlYWdsZWNyZXN0OjQuNi40",
+         "name": "Eagle Crest Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRlYWdsZXBvaW50amFwYW46NC4yLjI=",
+         "name": "Eagle Point Japan"
+      },
+      {
+         "id": "Q291cnNlCmRlYWdsZXdvb2Q6MS40LjQ=",
+         "name": "Eaglewood GC"
+      },
+      {
+         "id": "Q291cnNlCmRlZGVuZ2M6NC4yLjI=",
+         "name": "Eden Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRlaWNoZW5yaWVkb3Blbm5pbmU6MS4xLjQy",
+         "name": "Eichenried OPEN.9"
+      },
+      {
+         "id": "Q291cnNlCmRlbGRvcmFkbzoxLjAuMjA=",
+         "name": "El Dorado Golf & Beach Club"
+      },
+      {
+         "id": "Q291cnNlCmRlbGlzZWZhcm06NC4zLjA=",
+         "name": "Elisefarm Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRlbWlyYXRlc2djZmFsZG9jb3Vyc2U6NC4xLjM=",
+         "name": "Emirates Golf Club - Faldo Course"
+      },
+      {
+         "id": "Q291cnNlCmRlbXBvcmRhOjQuMy4x",
+         "name": "Empordà- Dunes Course"
+      },
+      {
+         "id": "Q291cnNlCmRlbml3YV9ha2FuX21hc2h1OjEuMi4xMg==",
+         "name": "Eniwa CC: Akan and Mashu"
+      },
+      {
+         "id": "Q291cnNlCmRlbml3YV9tYXNodV9zaGlrb3RzdToxLjIuMTU=",
+         "name": "Eniwa CC: Mashu and Shikotsu"
+      },
+      {
+         "id": "Q291cnNlCmRlbml3YV9zaGlrb3RzdV9ha2FuOjEuMi4xNg==",
+         "name": "Eniwa CC: Shikotsu and Akan"
+      },
+      {
+         "id": "Q291cnNlCmRlc2NvbmRpZG86MS4xLjEx",
+         "name": "Escondido Golf and Lake Club"
+      },
+      {
+         "id": "Q291cnNlCmRldGNoaW5naGlsbDoxLjIuMQ==",
+         "name": "Etchinghill G.C Leas Course"
+      },
+      {
+         "id": "Q291cnNlCmRjaGF0ZWF1d2hpc3RsZXI6NC41LjM=",
+         "name": "Fairmont Chateau Whistler Resort"
+      },
+      {
+         "id": "Q291cnNlCmRmYWxtb3V0aDo0LjIuMQ==",
+         "name": "Falmouth CC"
+      },
+      {
+         "id": "Q291cnNlCmRmaWVsZHJhbmNoZWFzdDoxLjEuOA==",
+         "name": "Fields Ranch East at PGA Frisco"
+      },
+      {
+         "id": "Q291cnNlCmRmaWVsZHJhbmNod2VzdDoxLjAuMzQ=",
+         "name": "Fields Ranch West at PGA Frisco"
+      },
+      {
+         "id": "Q291cnNlCmRmaXJla2VlcGVyZ2M6MS4yLjk=",
+         "name": "Firekeeper Golf Course"
+      },
+      {
+         "id": "Q291cnNlCmRmb250YW5hOjEuMC4yNg==",
+         "name": "Fontana GC"
+      },
+      {
+         "id": "Q291cnNlCmRmb3JzZ2FyZGVuOjEuMS42",
+         "name": "Forsgården GK"
+      },
+      {
+         "id": "Q291cnNlCmRmb3RhYmFycnlzY291cnQ6MS4wLjI2",
+         "name": "Fota Island - Barryscourt"
+      },
+      {
+         "id": "Q291cnNlCmRmb3RhYmVsdmVsbHk6MS4wLjIy",
+         "name": "Fota Island - Belvelly"
+      },
+      {
+         "id": "Q291cnNlCmRmb3RhZGVlcnBhcms6MS4yLjU=",
+         "name": "Fota Island - Deerpark"
+      },
+      {
+         "id": "Q291cnNlCmRmb3hoaWxsc2Jlcm5hcmRodW50OjQuMS4z",
+         "name": "Foxhills - Bernard Hunt"
+      },
+      {
+         "id": "Q291cnNlCmRmb3hoaWxsc2xvbmdjcm9zczo0LjEuMQ==",
+         "name": "Foxhills - Longcross"
+      },
+      {
+         "id": "Q291cnNlCmRmb3lsZWdjOjEuMi40",
+         "name": "Foyle Golf Centre"
+      },
+      {
+         "id": "Q291cnNlCmRmdWppY2xhc3NpYzo0LjIuMQ==",
+         "name": "Fuji Classic"
+      },
+      {
+         "id": "Q291cnNlCmRtdW5jaGVuZWljaGVucmllZDo0LjIuMQ==",
+         "name": "GC München Eichenried"
+      },
+      {
+         "id": "Q291cnNlCmRnY25ldWhvZnBhcmtsYW5kOjEuMi4xMw==",
+         "name": "GC Neuhof  Parkland Course"
+      },
+      {
+         "id": "Q291cnNlCmRnY25ldWhvZnNreWxpbmU6MS4yLjEz",
+         "name": "GC Neuhof  Skyline Course"
+      },
+      {
+         "id": "Q291cnNlCmRna2dnb2xmY2x1YjoxLjQuNg==",
+         "name": "GKG Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRnbG9yaWFnb2xmcmVzb3J0bmV3OjEuMi4xNA==",
+         "name": "Gloria Golf Resort - New Course"
+      },
+      {
+         "id": "Q291cnNlCmRnbG9yaWFnb2xmcmVzb3J0b2xkOjEuMi4xMQ==",
+         "name": "Gloria Golf Resort - Old Course"
+      },
+      {
+         "id": "Q291cnNlCmRnbG9yaWFnb2xmcmVzb3J0dmVyZGU6MS4xLjE0",
+         "name": "Gloria Golf Resort - Verde Course"
+      },
+      {
+         "id": "Q291cnNlCmRnb2xmYW5kbW9yZWh1Y2tpbmdlbjoxLjMuMTM=",
+         "name": "Golf & More Huckingen"
+      },
+      {
+         "id": "Q291cnNlCmRnb2xmY2x1YmRlZ2VuZXZlOjEuMi4xMQ==",
+         "name": "Golf Club de Genève"
+      },
+      {
+         "id": "Q291cnNlCmRnY2hhbmF1OjEuNS42",
+         "name": "Golf Club Hanau-Wilhelmsbad"
+      },
+      {
+         "id": "Q291cnNlCmRoZXJ6OjEuMS45",
+         "name": "Golf Club Herzogenaurach"
+      },
+      {
+         "id": "Q291cnNlCmR6aWxsZXJ0YWx1ZGVybnM6NC41LjI=",
+         "name": "Golf Club Zillertal - Uderns"
+      },
+      {
+         "id": "Q291cnNlCmRhbmRyYXR4OjEuNC4z",
+         "name": "Golf de Andratx"
+      },
+      {
+         "id": "Q291cnNlCmRnb2xmZGVqb3llbnZhbG1hcmx5OjEuMS40",
+         "name": "Golf de Joyenval -  The Marly Course"
+      },
+      {
+         "id": "Q291cnNlCmRnb2xmZGVqb3llbnZhbHJldHo6MS4xLjQ=",
+         "name": "Golf de Joyenval - The Retz Course"
+      },
+      {
+         "id": "Q291cnNlCmRnb2xmZGVsYWJvdWxpZWZvcmVzdDoxLjIuOQ==",
+         "name": "Golf De La Boulie Forest Course"
+      },
+      {
+         "id": "Q291cnNlCmRnb2xmZGVzYWludGNsb3VkZ3JlZW46MS4zLjc=",
+         "name": "Golf de Saint-Cloud Green Course"
+      },
+      {
+         "id": "Q291cnNlCmRnb2xmZGVzYWludGNsb3VkeWVsbG93OjEuNC40",
+         "name": "Golf de Saint-Cloud Yellow Course"
+      },
+      {
+         "id": "Q291cnNlCmRnb2xmZHVmb3J0OjEuMi44",
+         "name": "Golf Du Fort"
+      },
+      {
+         "id": "Q291cnNlCmRzY2hsb3NzcGxhdHo6MS4yLjc=",
+         "name": "Golf Fleesensee Schloss -Platz"
+      },
+      {
+         "id": "Q291cnNlCmRsb3NvbmVnb2xmY2x1YjoxLjQuNA==",
+         "name": "Golf Gerre Losone"
+      },
+      {
+         "id": "Q291cnNlCmRyZWRnb2xmbW9vcmZsZWV0YmxhY2s6MS4xLjc=",
+         "name": "Golf Lounge Resort – Black Course"
+      },
+      {
+         "id": "Q291cnNlCmR5YnJpZzoxLjEuNg==",
+         "name": "Golf Ybrig"
+      },
+      {
+         "id": "Q291cnNlCmRnb2xmYmFhbmJlbnR3b3Vkb3o6MS4yLjEw",
+         "name": "Golfbaan Bentwoud Oostwoud Zuidwoud"
+      },
+      {
+         "id": "Q291cnNlCmRnb2xmYmFhbmJlbnR3b3Vkd286MS4zLjg=",
+         "name": "Golfbaan Bentwoud Westwoud Oostwoud"
+      },
+      {
+         "id": "Q291cnNlCmRnb2xmYmFhbmJlbnR3b3Vkenc6MS4yLjEx",
+         "name": "Golfbaan Bentwoud Zuidwoud Westwoud"
+      },
+      {
+         "id": "Q291cnNlCmRjcm9tc3RyaWplbjoxLjIuMw==",
+         "name": "Golfclub Cromstrijen"
+      },
+      {
+         "id": "Q291cnNlCmRjcm9tc3RyaWplbm5pbmU6MS4xLjI=",
+         "name": "Golfclub Cromstrijen - 9 Hole Course"
+      },
+      {
+         "id": "Q291cnNlCmRncmV2ZW5tdWhsZTo0LjYuMg==",
+         "name": "Golfclub Grevenmühle"
+      },
+      {
+         "id": "Q291cnNlCmRnY211cnN0YXR0ZW46MS40LjI=",
+         "name": "Golfclub Gut Murstätten"
+      },
+      {
+         "id": "Q291cnNlCmRkZWtrZXJ3YXJtb25kY291cnNlOjEuMS4xOQ==",
+         "name": "Golfclub Kagerzoom"
+      },
+      {
+         "id": "Q291cnNlCmRzeWtlYWI6MS4yLjE3",
+         "name": "Golfclub Syke - Course A & B"
+      },
+      {
+         "id": "Q291cnNlCmRzeWtlYWM6MS4xLjE0",
+         "name": "Golfclub Syke - Course A & C"
+      },
+      {
+         "id": "Q291cnNlCmRzeWtlYmM6MS4xLjEy",
+         "name": "Golfclub Syke - Course B & C"
+      },
+      {
+         "id": "Q291cnNlCmRtb29zc2VlOjEuMS41",
+         "name": "GolfPark Moossee"
+      },
+      {
+         "id": "Q291cnNlCmRvdGVsZmluZ2VuZ29sZmNsdWI6MS4yLjQ=",
+         "name": "Golfpark Otelfingen"
+      },
+      {
+         "id": "Q291cnNlCmRnb3p6ZXJyYW5jaDo0LjUuMw==",
+         "name": "Gozzer Ranch"
+      },
+      {
+         "id": "Q291cnNlCmRncmFuaXRlZ3Jhbml0ZXF1aW5jeTo0LjcuNA==",
+         "name": "Granite Links - Granite/Quincy"
+      },
+      {
+         "id": "Q291cnNlCmRncmFuaXRlbWlsdG9uZ3Jhbml0ZTo0LjYuNA==",
+         "name": "Granite Links - Milton/Granite"
+      },
+      {
+         "id": "Q291cnNlCmRncmFuaXRlcXVpbmN5bWlsdG9uOjQuNi40",
+         "name": "Granite Links - Quincy/Milton"
+      },
+      {
+         "id": "Q291cnNlCmRncmVhdG5vcnRoZXJuOjEuNy4xMg==",
+         "name": "Great Northern"
+      },
+      {
+         "id": "Q291cnNlCmRnbmFjYWRlbXk6MS4zLjY=",
+         "name": "Great Northern Academy"
+      },
+      {
+         "id": "Q291cnNlCmRncmVlbnZhbGxleXJhbmNoOjEuMi43",
+         "name": "Green Valley Ranch"
+      },
+      {
+         "id": "Q291cnNlCmRndW1iYWxkZToxLjEuMw==",
+         "name": "Gumbalde GC"
+      },
+      {
+         "id": "Q291cnNlCmRndXRiZXJnZToxLjIuMg==",
+         "name": "Gut Berge "
+      },
+      {
+         "id": "Q291cnNlCmRndXRrYWRlbmFiOjEuMi4xMA==",
+         "name": "Gut Kaden G.C. A-B"
+      },
+      {
+         "id": "Q291cnNlCmRndXRrYWRlbmNhOjEuMi45",
+         "name": "Gut Kaden G.C. C-A"
+      },
+      {
+         "id": "Q291cnNlCmRndXRrYWRlbmNiOjEuMi45",
+         "name": "Gut Kaden G.C. C-B"
+      },
+      {
+         "id": "Q291cnNlCmRoYWxsYnJvb2tyY291cnNlOjEuMS44",
+         "name": "Hallbrook Country Club"
+      },
+      {
+         "id": "Q291cnNlCmRoYW5uYWNvdW50cnk6NC4yLjI=",
+         "name": "Hanna Country Club"
+      },
+      {
+         "id": "Q291cnNlCmRoYXBweWdvbGZlcjoxLjIuNA==",
+         "name": "Happy Golfer Golfclub"
+      },
+      {
+         "id": "Q291cnNlCmRoYXJ0Y29tbW9uOjEuMi4yMQ==",
+         "name": "Hart Common Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRoYXJ0Zm9yZDoxLjIuOQ==",
+         "name": "Hartford Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRoYXZlcmRhbHM6MS4zLjQ=",
+         "name": "Haverdals Golfklubb"
+      },
+      {
+         "id": "Q291cnNlCmRoYXdrdHJlZToxLjQuMTM=",
+         "name": "Hawktree Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRoYXl3YXJkc2hlYXRoZ2M6MS4yLjM=",
+         "name": "Haywards Heath Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRoZWxzaW5nb3I6NC4zLjI=",
+         "name": "Helsingør Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRoZXRyaWprdmFubWFyZ3JhdGVuOjEuMC4zMw==",
+         "name": "Het Rijk van Margraten"
+      },
+      {
+         "id": "Q291cnNlCmRoZXRyaWprOjEuMS4xMQ==",
+         "name": "Het Rijk van Nijmegen"
+      },
+      {
+         "id": "Q291cnNlCmRoZXZlcmNhc3RsZToxLjEuMw==",
+         "name": "Hever Castle "
+      },
+      {
+         "id": "Q291cnNlCmRoaWRkZW5jYW55b246MS4yLjEy",
+         "name": "Hidden Canyon"
+      },
+      {
+         "id": "Q291cnNlCmRoaWxsZXJvZDoxLjYuNg==",
+         "name": "Hillerød Golf Klub"
+      },
+      {
+         "id": "Q291cnNlCmRoaWxsc2lkZToxLjQuOA==",
+         "name": "Hillside Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRoaWxsd29vZDoxLjQuNw==",
+         "name": "Hillwood CC"
+      },
+      {
+         "id": "Q291cnNlCmRoaWx2ZXJzdW1zY2hlY291cnNlOjEuNC41",
+         "name": "Hilversumsche Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRoaW1tZXJsYW5kbmV3OjEuMy40",
+         "name": "HimmerLand Resort - New Course"
+      },
+      {
+         "id": "Q291cnNlCmRoaW1tZXJsYW5kb2xkOjEuMi42",
+         "name": "HimmerLand Resort - Old Course"
+      },
+      {
+         "id": "Q291cnNlCmRoaW50b246MS4yLjE4",
+         "name": "Hinton Rönnebäck GC"
+      },
+      {
+         "id": "Q291cnNlCmRoaXR0ZmVsZDoxLjIuNw==",
+         "name": "HLGC Hittfeld"
+      },
+      {
+         "id": "Q291cnNlCmRob2ZndXRnZW9yZ2VudGhhbDoxLjEuMg==",
+         "name": "Hofgut Georgenthal"
+      },
+      {
+         "id": "Q291cnNlCmRob2ZndXQ6MS40LjEw",
+         "name": "Hofgut Scheibenhardt Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRob2duZWNrOjEuMS4y",
+         "name": "Hog Neck Golf Course"
+      },
+      {
+         "id": "Q291cnNlCmRob2x6aGF1c2VybjoxLjQuMTQ=",
+         "name": "Holzhäusern Golf Park"
+      },
+      {
+         "id": "Q291cnNlCmRob29nZWdyYXZlbmNvdXJzZToxLjEuNA==",
+         "name": "Hooge Graven  GolfClub Ommen"
+      },
+      {
+         "id": "Q291cnNlCmRodXNlYnloYW5rbzoxLjEuMQ==",
+         "name": "Huseby & Hankø Golfklubb"
+      },
+      {
+         "id": "Q291cnNlCmRpbm5pc2Jyb29rOjEuNC43",
+         "name": "Innisbrook Copperhead"
+      },
+      {
+         "id": "Q291cnNlCmRpcm9uaG9yc2U6MS4xLjk=",
+         "name": "Iron Horse Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRqY2I6NS4wLjE=",
+         "name": "JCB Golf and Country Club"
+      },
+      {
+         "id": "Q291cnNlCmRqdW1laXJhaGVhcnRoOjQuNS41",
+         "name": "Jumeirah Golf Estates - Earth Course"
+      },
+      {
+         "id": "Q291cnNlCmRqdW1lcmlhaGZpcmU6NC40LjQ=",
+         "name": "Jumeirah Golf Estates - Fire Course"
+      },
+      {
+         "id": "Q291cnNlCmRrYWxpbm93ZXBvbGE6MS4yLjI3",
+         "name": "Kalinowe Pola G.C."
+      },
+      {
+         "id": "Q291cnNlCmRrYXJsc3RhZHNnb2xma2x1YmI6NC4zLjE=",
+         "name": "Karlstads Golfklubb"
+      },
+      {
+         "id": "Q291cnNlCmRrYXdhbmFvc2hpbWE6MS4zLjEy",
+         "name": "Kawana Hotel Oshima Course"
+      },
+      {
+         "id": "Q291cnNlCmRrZW9sdToxLjMuOQ==",
+         "name": "Ke'olu Golf Course"
+      },
+      {
+         "id": "Q291cnNlCmRrZWlsaXJnYzoxLjIuNw==",
+         "name": "Keilir Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRrZW1wZmVyaG9mOjEuMy4yMA==",
+         "name": "Kempferhof Golf Course"
+      },
+      {
+         "id": "Q291cnNlCmRrZXBwZWxjbHViOjEuMi40",
+         "name": "Keppel Club"
+      },
+      {
+         "id": "Q291cnNlCmRrZXR0bGVicm9vazoxLjEuMTI=",
+         "name": "Kettle Brook GC"
+      },
+      {
+         "id": "Q291cnNlCmRrZXlhOjEuMS4zOA==",
+         "name": "Keya Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmR0cnVtcHR1cm5iZXJyeWJydWNlOjQuMy4y",
+         "name": "King Robert The Bruce - Trump Turnberry"
+      },
+      {
+         "id": "Q291cnNlCmRraW5nc2ZpZWxkOjEuMS45",
+         "name": "Kingsfield Golf Centre"
+      },
+      {
+         "id": "Q291cnNlCmRraXJieW11eGxvZTo0LjMuMQ==",
+         "name": "Kirby Muxloe Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRraXNzaW5ndHJlZToxLjIuMTA=",
+         "name": "Kissing Tree"
+      },
+      {
+         "id": "Q291cnNlCmRraXR6YnVoZWxzY2h3YXJ6ZWU6NC4yLjE=",
+         "name": "Kitzbühel-Schwarzee-Reith"
+      },
+      {
+         "id": "Q291cnNlCmRrb2tzaWpkZToxLjEuOQ==",
+         "name": "Koksijde Golf ter Hille  "
+      },
+      {
+         "id": "Q291cnNlCmRrb25nc2Jlcmc6NC4yLjA=",
+         "name": "Kongsberg Golfbane"
+      },
+      {
+         "id": "Q291cnNlCmRsYXZpc3RhOjEuMS40",
+         "name": "La Vista Country Club"
+      },
+      {
+         "id": "Q291cnNlCmRsYWdvbWFyOjEuMi43",
+         "name": "Lago Mar Country Club"
+      },
+      {
+         "id": "Q291cnNlCmRsYWtlZ2VuZXZhOjEuMS4yMQ==",
+         "name": "Lake Geneva Country Club"
+      },
+      {
+         "id": "Q291cnNlCmRsYWtlc2lkZWdjOjEuMi4z",
+         "name": "Lakeside Golf Course "
+      },
+      {
+         "id": "Q291cnNlCmRsYW5kZXJ5ZHNjbGFzc2ljOjEuMS43",
+         "name": "Landeryds GC - Classic"
+      },
+      {
+         "id": "Q291cnNlCmRsYW5kZ29lZGJlcmd2bGlldDoxLjIuNA==",
+         "name": "Landgoed Bergvliet GC"
+      },
+      {
+         "id": "Q291cnNlCmRjYXBtYWxvOjEuMS4xNQ==",
+         "name": "Le Golf Cap Malo"
+      },
+      {
+         "id": "Q291cnNlCmRsZXRvdXF1ZXQ6MS42LjQ=",
+         "name": "Le Touquet Golf Resort"
+      },
+      {
+         "id": "Q291cnNlCmRsZW9uZGVtb250YW5hOjEuMi45",
+         "name": "Leon De Montana"
+      },
+      {
+         "id": "Q291cnNlCmRsaW5rb3Bpbmc6MS41Ljk=",
+         "name": "Linköping GolfKlubb"
+      },
+      {
+         "id": "Q291cnNlCmRsb2dhbmNjOjQuNS4w",
+         "name": "Logan Country Club "
+      },
+      {
+         "id": "Q291cnNlCmRsb25nc3V0dG9uY291cnNlOjEuMi43",
+         "name": "Long Sutton G.C. "
+      },
+      {
+         "id": "Q291cnNlCmRsb25nbGVhZjo0LjIuMQ==",
+         "name": "Longleaf Golf & Family Club"
+      },
+      {
+         "id": "Q291cnNlCmRsb3NieToxLjUuNw==",
+         "name": "Losby Østmork Course"
+      },
+      {
+         "id": "Q291cnNlCmRsb3N0d29vZGdsZW46MS4yLjE=",
+         "name": "Lostwood Glen"
+      },
+      {
+         "id": "Q291cnNlCmRsdWJrZXJzYW5kZm9yZXN0OjEuMy4xNA==",
+         "name": "Lübker Golf Resort Sand & Forest"
+      },
+      {
+         "id": "Q291cnNlCmRsdWJrZXJzYW5kc2t5OjEuMi4xMw==",
+         "name": "Lübker Golf Resort Sand & Sky"
+      },
+      {
+         "id": "Q291cnNlCmRsdWJrZXJza3lmb3Jlc3Q6MS4zLjc=",
+         "name": "Lübker Golf Resort Sky & Forest"
+      },
+      {
+         "id": "Q291cnNlCmRseWRpbmdlZ29sZmNsdWI6MS4yLjQ=",
+         "name": "Lydinge Golfklubb"
+      },
+      {
+         "id": "Q291cnNlCmRtYWluc3Blc3NhcnRjb3Vyc2U6MS4yLjY=",
+         "name": "Main-Spessart G.C."
+      },
+      {
+         "id": "Q291cnNlCmRtYWluemVyOjEuNi4xMw==",
+         "name": "Mainzer Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRtYWtlbmE6MS4xLjIw",
+         "name": "Makena Golf & Beach Club"
+      },
+      {
+         "id": "Q291cnNlCmRtYW1tb3RoZHVuZXM6NC44LjI=",
+         "name": "Mammoth Dunes"
+      },
+      {
+         "id": "Q291cnNlCmRlc2JqZXJnbWFyYmFlazoxLjIuNA==",
+         "name": "Marbæk by NorSea"
+      },
+      {
+         "id": "Q291cnNlCmRtYXRzdW1vdG9hc2FtYToxLjMuNg==",
+         "name": "Matsumoto Asama Country Club"
+      },
+      {
+         "id": "Q291cnNlCmRtZWxhbmQ6MS4zLjM=",
+         "name": "Meland Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRtaWFjb21ldDoxLjIuNw==",
+         "name": "Miacomet Golf Course"
+      },
+      {
+         "id": "Q291cnNlCmRtaWFtaWxha2VzdGhlc2VuYXRvcjo0LjIuMQ==",
+         "name": "Miami Lakes the Senator"
+      },
+      {
+         "id": "Q291cnNlCmRtaWNjb3N1a2VlOjQuMi4x",
+         "name": "Miccosukee GCC - Marlin/Dolphin"
+      },
+      {
+         "id": "Q291cnNlCmRtaWRsYW5kczoxLjMuMg==",
+         "name": "Midland Country Club"
+      },
+      {
+         "id": "Q291cnNlCmRtaWVtaW5nZXJwbGF0ZWF1OjEuMS4xMA==",
+         "name": "Mieminger Plateau GC"
+      },
+      {
+         "id": "Q291cnNlCmRtaWtsYWdhcmQ6MS41LjE2",
+         "name": "Miklagard GolfKlubb"
+      },
+      {
+         "id": "Q291cnNlCmRtaXNzaW9uaGlsbHM6MS4xLjU=",
+         "name": "Mission Hills Country Club"
+      },
+      {
+         "id": "Q291cnNlCmRtb2RyeWxhczo0LjUuMg==",
+         "name": "Modry Las Golf Resort"
+      },
+      {
+         "id": "Q291cnNlCmRtb2xpbmV0dG86MS4yLjM=",
+         "name": "Molinetto CC"
+      },
+      {
+         "id": "Q291cnNlCmRtb250cmV1eG5ldmFkYTo0LjUuNw==",
+         "name": "Montrêux Golf & Country Club"
+      },
+      {
+         "id": "Q291cnNlCmRtb29yZXBhcms6MS4yLjU=",
+         "name": "Moore Park Golf Course"
+      },
+      {
+         "id": "Q291cnNlCmRtb3VudGVkZ2Vjb21iZXRoZXdvb2RzOjEuMy42",
+         "name": "Mount Edgecombe The Woods"
+      },
+      {
+         "id": "Q291cnNlCmRtdWxsaW5nYXI6MS4yLjk=",
+         "name": "Mullingar GC"
+      },
+      {
+         "id": "Q291cnNlCmRtdXJob2Y6MS4xLjEx",
+         "name": "Murhof Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRyaXZhOjEuMS4z",
+         "name": "Mustafa V. Koç Golf Course"
+      },
+      {
+         "id": "Q291cnNlCmRuYXJ1bzo0LjMuMQ==",
+         "name": "Naruo Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRuYXRpb25hbGdvbGZyb21hbmlhOjEuMS40",
+         "name": "National Golf & Country Club Romania"
+      },
+      {
+         "id": "Q291cnNlCmRuY3Jzb3V0aDoxLjQuMw==",
+         "name": "NCR C.C. South Course"
+      },
+      {
+         "id": "Q291cnNlCmRteXN0aWNyb2NrOjQuNy4x",
+         "name": "Nemacolin - Mystic Rock"
+      },
+      {
+         "id": "Q291cnNlCmRzaGVwaGVyZHNyb2NrOjEuMS4xMA==",
+         "name": "Nemacolin - Shepherd's Rock"
+      },
+      {
+         "id": "Q291cnNlCmRuZXV1bG06MS4yLjE0",
+         "name": "New Golf Club - Neu-Ulm"
+      },
+      {
+         "id": "Q291cnNlCmRuaWNrbGF1c25vcnRoZ2M6MS4xLjQ=",
+         "name": "Nicklaus North GC"
+      },
+      {
+         "id": "Q291cnNlCmRub2JvcmliZXRzdToxLjQuMTA=",
+         "name": "Noboribetsu Country Club"
+      },
+      {
+         "id": "Q291cnNlCmRub2tpYXJpdmVycml2OjEuMS4xNA==",
+         "name": "Nokia River River Course"
+      },
+      {
+         "id": "Q291cnNlCmRub2tpYXJpdmVycm9rOjEuNC4xMQ==",
+         "name": "Nokia River Rock Course"
+      },
+      {
+         "id": "Q291cnNlCmRub3J0aHNob3JlcHJlc2VydmU6MS4xLjc=",
+         "name": "North Shore Preserve"
+      },
+      {
+         "id": "Q291cnNlCmRvYWtkYWxlOjEuMS42",
+         "name": "Oakdale Golf and Country Club"
+      },
+      {
+         "id": "Q291cnNlCmRvYWt3b29kY2M6MS4zLjg=",
+         "name": "Oakwood CC"
+      },
+      {
+         "id": "Q291cnNlCmRvY2tlbmJ1cmdoOjEuMS4y",
+         "name": "Ockenburgh"
+      },
+      {
+         "id": "Q291cnNlCmRvbGRtYWNkb25hbGQ6NC41LjQ=",
+         "name": "Old Macdonald"
+      },
+      {
+         "id": "Q291cnNlCmRvbGRzYW5kd2ljaDo0LjIuMQ==",
+         "name": "Old Sandwich Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRvbGR3b3JrczoxLjIuOA==",
+         "name": "Old Works Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRvbHltcGljcmlvOjEuNC42",
+         "name": "Olympic Golf Course"
+      },
+      {
+         "id": "Q291cnNlCmRvbWFudToxLjEuMw==",
+         "name": "Omanu GC"
+      },
+      {
+         "id": "Q291cnNlCmRvc3dlZ29sYWtlOjEuMy4xMA==",
+         "name": "Oswego Lake CC"
+      },
+      {
+         "id": "Q291cnNlCmRvdmVyYnJvb2s6MS4zLjU=",
+         "name": "Overbrook Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRveGJvdzoxLjMuNA==",
+         "name": "Oxbow Country Club"
+      },
+      {
+         "id": "Q291cnNlCmRwYWxtZXJzdG93bjoxLjEuMTU=",
+         "name": "Palmerstown Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRwaXRjaHB1dHRndWFsdGE6NC4zLjI=",
+         "name": "Par3 p&p Gualta"
+      },
+      {
+         "id": "Q291cnNlCmRwYXJpc2ludGVybmF0aW9uYWw6MS4yLjI=",
+         "name": "Paris International G.C."
+      },
+      {
+         "id": "Q291cnNlCmRwYXJrZ29sZjoxLjIuNQ==",
+         "name": "Park Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRwYXVsdG9uc2djOjQuMi4x",
+         "name": "Paultons Golf Centre"
+      },
+      {
+         "id": "Q291cnNlCmRwZW5yaG9zcGFyazoxLjEuMg==",
+         "name": "Penrhos Park Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRwZXVyYW1hYXBvcmtrYWxhOjEuMi41",
+         "name": "Peuramaa Golf Porkkala Course"
+      },
+      {
+         "id": "Q291cnNlCmRwZXVyYW1hYXZhbmhhcGV1cmE6MS4yLjU=",
+         "name": "Peuramaa Golf Vanha Peura"
+      },
+      {
+         "id": "Q291cnNlCmRwZ2F3ZXN0bW91bnRhaW46MS4yLjQ=",
+         "name": "PGA West Mountain"
+      },
+      {
+         "id": "Q291cnNlCmRwZ2F3ZXN0bmlja2xhdXM6MS4xLjEz",
+         "name": "PGA West Nicklaus Tournament Course"
+      },
+      {
+         "id": "Q291cnNlCmRwaG9lbml4bmljaGluYW50YWthY2hpaG86MS4xLjU=",
+         "name": "Phoenix CC Nichinan - Takachiho "
+      },
+      {
+         "id": "Q291cnNlCmRwaG9lbml4c3VtaXlvc2hpbmljaGluYW46MS4xLjQ=",
+         "name": "Phoenix CC Sumiyoshi - Nichinan"
+      },
+      {
+         "id": "Q291cnNlCmRwaG9lbml4dGFrYWNoaWhvc3VtaXlvc2hpOjEuMS40",
+         "name": "Phoenix CC Takachiho - Sumiyoshi "
+      },
+      {
+         "id": "Q291cnNlCmRwaW5lYnJvb2s6MS4yLjg=",
+         "name": "Pine Brook C.C."
+      },
+      {
+         "id": "Q291cnNlCmRwb2tlZ2FtYToxLjIuOA==",
+         "name": "Pokegama G.C"
+      },
+      {
+         "id": "Q291cnNlCmRwb3J0aHVyb246MS4xLjc=",
+         "name": "Port Huron G.C."
+      },
+      {
+         "id": "Q291cnNlCmRwcmFpcmllYmx1ZmY6MS4yLjU=",
+         "name": "Prairie Bluff"
+      },
+      {
+         "id": "Q291cnNlCmRwcmltbGFuZDoxLjIuMTA=",
+         "name": "Primland - Highland Course"
+      },
+      {
+         "id": "Q291cnNlCmRwcmluY2VuYm9zY2hnb2xkcmVkOjEuMi43",
+         "name": "Princenbosch Golfclub: Course A B"
+      },
+      {
+         "id": "Q291cnNlCmRwcmluY2VuYm9zY2hyZWRibHVlOjEuMi43",
+         "name": "Princenbosch Golfclub: Course B C"
+      },
+      {
+         "id": "Q291cnNlCmRwcmluY2VuYm9zY2hibHVlZ29sZDoxLjIuOA==",
+         "name": "Princenbosch Golfclub: Course C A"
+      },
+      {
+         "id": "Q291cnNlCmRwcm9tb250b3J5ZHllY2FueW9uOjEuNS45",
+         "name": "Promontory - Dye Canyon Course"
+      },
+      {
+         "id": "Q291cnNlCmRwcm9tb250b3J5bmlja2xhdXM6MS4yLjg=",
+         "name": "Promontory - Nicklaus Painted Valley Course"
+      },
+      {
+         "id": "Q291cnNlCmRxaWRkaXlhZmFsZG86NC4yLjA=",
+         "name": "Qiddiya Faldo"
+      },
+      {
+         "id": "Q291cnNlCmRxdWFycnlyaWRnZToxLjEuMTA=",
+         "name": "Quarry Ridge"
+      },
+      {
+         "id": "Q291cnNlCmRyYWU6MS4xLjM=",
+         "name": "Rae Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRyZXlramF2aWtncmFmYXI6MS41Ljk=",
+         "name": "Reykjavik Grafarholt"
+      },
+      {
+         "id": "Q291cnNlCmRyZXlramF2aWtrb3JwYWFpbmxhbmRpZDoxLjIuMTI=",
+         "name": "Reykjavik Korpa Ain/Landid "
+      },
+      {
+         "id": "Q291cnNlCmRyZXlramF2aWtrb3JwYXNqb3Jpbm5haW46MS4yLjEw",
+         "name": "Reykjavik Korpa Sjorinn/Ain"
+      },
+      {
+         "id": "Q291cnNlCmRyZXlramF2aWtrb3JwYXNqb3Jpbm5sYW5kaW86MS4zLjEw",
+         "name": "Reykjavik Korpa Sjorinn/Landid"
+      },
+      {
+         "id": "Q291cnNlCmRyaWNobGFuZGNjOjEuMy4xMw==",
+         "name": "Richland Country Club"
+      },
+      {
+         "id": "Q291cnNlCmRyaXZlcnNpZGVzYXNrYXRjaGV3YW46NC4xLjM=",
+         "name": "Riverside Country Club"
+      },
+      {
+         "id": "Q291cnNlCmRyaXZlcnNpZGVuZXdicnVuc3dpY2s6NC4xLjM=",
+         "name": "Riverside New Brunswick"
+      },
+      {
+         "id": "Q291cnNlCmRyaXlhZGh0b3VybmFtZW50OjQuMC4xMQ==",
+         "name": "Riyadh Golf Club - LIV Edition"
+      },
+      {
+         "id": "Q291cnNlCmRyb2NrbGVkZ2U6MS4yLjU=",
+         "name": "Rockledge Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRyb21hbmJ5OjEuMi4z",
+         "name": "Romanby Golf and Country Club"
+      },
+      {
+         "id": "Q291cnNlCmRiaXJrZGFsZToxLjMuMTM=",
+         "name": "Royal Birkdale"
+      },
+      {
+         "id": "Q291cnNlCmR0aGVyb3lhbGNsdWI6MS4yLjU=",
+         "name": "Royal Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRob21idXJnZXI6MS4xLjg=",
+         "name": "Royal Homburger"
+      },
+      {
+         "id": "Q291cnNlCmRyb3lhbG1lbGJvdXJuZWVhc3Q6MS4yLjE1",
+         "name": "Royal Melbourne Golf Club East Course"
+      },
+      {
+         "id": "Q291cnNlCmRyb3lhbG1lbGJvdXJuZXdlc3Q6MS40Ljg=",
+         "name": "Royal Melbourne Golf Club West Course"
+      },
+      {
+         "id": "Q291cnNlCmRyb3lhbG9zdGVuZDoxLjEuMTE=",
+         "name": "Royal Ostend GC"
+      },
+      {
+         "id": "Q291cnNlCmRyb3lhbHN0Z2VvcmdlczoxLjAuMjY=",
+         "name": "Royal St George's "
+      },
+      {
+         "id": "Q291cnNlCmRyb3lhbHRyb29uOjEuNS4xMA==",
+         "name": "Royal Troon"
+      },
+      {
+         "id": "Q291cnNlCmRydW5nc3RlZGNvdXJzZToxLjQuMTA=",
+         "name": "Rungsted Golf Course"
+      },
+      {
+         "id": "Q291cnNlCmRzYW5kcml2ZXI6MS4wLjEw",
+         "name": "Sand River"
+      },
+      {
+         "id": "Q291cnNlCmRzZWFpc2xhbmRfcGxhbnRhdGlvbjoxLjQuMjE=",
+         "name": "Sea Island Plantation"
+      },
+      {
+         "id": "Q291cnNlCmRzZWFpc2xhbmRfc2Vhc2lkZTo0LjAuMg==",
+         "name": "Sea Island Seaside "
+      },
+      {
+         "id": "Q291cnNlCmRzZWJvbmFjazoxLjMuMTQ=",
+         "name": "Sebonack"
+      },
+      {
+         "id": "Q291cnNlCmRzZWRnZXZhbGxleTo0LjUuNA==",
+         "name": "Sedge Valley"
+      },
+      {
+         "id": "Q291cnNlCmRzZW1iYXdhbmc6MS4xLjQ=",
+         "name": "Sembawang Country Club"
+      },
+      {
+         "id": "Q291cnNlCmRzZW50b3Nhc2VyYXBvbmc6NC4zLjE=",
+         "name": "Sentosa - The Serapong"
+      },
+      {
+         "id": "Q291cnNlCmRzaGFkb3dsYW5kczoxLjMuMTE=",
+         "name": "Shadowlands"
+      },
+      {
+         "id": "Q291cnNlCmRzaGFuZ3JpbGFfY2hhbXBpb25faGVyaXRhZ2U6MS4xLjk=",
+         "name": "Shangri-La GC, Champions & Heritage"
+      },
+      {
+         "id": "Q291cnNlCmRzaGFuZ3JpbGFfaGVyaXRhZ2VfbGVnZW5kOjEuMS42",
+         "name": "Shangri-La GC, Heritage & Legends"
+      },
+      {
+         "id": "Q291cnNlCmRzaGFuZ3JpbGFfbGVnZW5kX2NoYW1waW9uOjEuMS44",
+         "name": "Shangri-La GC, Legends & Champions"
+      },
+      {
+         "id": "Q291cnNlCmRzaGFycGxleWdjOjQuNC4w",
+         "name": "Sharpley Springs Golf Course"
+      },
+      {
+         "id": "Q291cnNlCmRzaGVsdGVyaGFyYm9yOjEuMy4xMg==",
+         "name": "Shelter Harbor"
+      },
+      {
+         "id": "Q291cnNlCmRzaGlzaGlkb2hpbGxzOjEuMi42",
+         "name": "Shishido Hills Country Club - West Course"
+      },
+      {
+         "id": "Q291cnNlCmRzaGl6dWhpbGxzOjEuMy4z",
+         "name": "Shizu Hills Country Club"
+      },
+      {
+         "id": "Q291cnNlCmRzaG9vdGluZ3N0YXI6MS4yLjEy",
+         "name": "Shooting Star"
+      },
+      {
+         "id": "Q291cnNlCmRzaWxvcmlkZ2U6MS40LjU=",
+         "name": "Silo Ridge Field Club"
+      },
+      {
+         "id": "Q291cnNlCmRzaWx2ZXJsZWFmOjQuNS4x",
+         "name": "Silverleaf Club"
+      },
+      {
+         "id": "Q291cnNlCmRzbGluZm9sZDoxLjIuNA==",
+         "name": "Slinfold Club"
+      },
+      {
+         "id": "Q291cnNlCmRzb2xhZm9ydXM6MS4yLjQ=",
+         "name": "Sola GK - Forus"
+      },
+      {
+         "id": "Q291cnNlCmRzb2xhc29sYXN0cmFuZGVuOjEuMy4z",
+         "name": "Sola GK - Solastranden"
+      },
+      {
+         "id": "Q291cnNlCmRzdGFuZHJld3NjYXN0bGU6MS4yLjk=",
+         "name": "St Andrews Links Castle Course"
+      },
+      {
+         "id": "Q291cnNlCmRzdGFuZHJld3NqdWJpbGVlOjEuMi4xMA==",
+         "name": "St Andrews Links Jubilee Course"
+      },
+      {
+         "id": "Q291cnNlCmRzdGNsYWlydGVycmFjZToxLjMuOQ==",
+         "name": "St Clair Terrace Course"
+      },
+      {
+         "id": "Q291cnNlCmRzdGF2YW5nZXI6MS4yLjI=",
+         "name": "Stavanger Golfklubb"
+      },
+      {
+         "id": "Q291cnNlCmRzdGVuc2JhbGxlZ2FhcmRnY2VsYmFla2JyYWtvcjoxLjkuNA==",
+         "name": "Stensballegaard Golf Club Elbaek/Brakor"
+      },
+      {
+         "id": "Q291cnNlCmRzdGVuc2JhbGxlZ2FhcmRnY2d1bGRiamVyZ2JyYWtvcjoxLjUuNg==",
+         "name": "Stensballegaard Golf Club Guldbjerg/Brakor"
+      },
+      {
+         "id": "Q291cnNlCmRzdGVuc2JhbGxlZ2FhcmRnY2d1bGRiamVyZ2VsYmFlazoxLjQuOQ==",
+         "name": "Stensballegaard Golf Club Guldbjerg/Elbaek"
+      },
+      {
+         "id": "Q291cnNlCmRzdGpvcmRhbDoxLjIuNQ==",
+         "name": "Stjordal Golfklubb"
+      },
+      {
+         "id": "Q291cnNlCmRzdG9ja2Jyb29rOjEuMS42",
+         "name": "Stock Brook G.C."
+      },
+      {
+         "id": "Q291cnNlCmRzdHJhbmR0b3JwY291cnNlOjEuMS40",
+         "name": "Strandtorp Course"
+      },
+      {
+         "id": "Q291cnNlCmRzdHJhdGZvcmRvYWtzOjEuMS4z",
+         "name": "Stratford Oaks GC"
+      },
+      {
+         "id": "Q291cnNlCmRzdHV0dGdhcnRzb2xpdHVkZToxLjMuMTA=",
+         "name": "Stuttgarter Golf-Club Solitude"
+      },
+      {
+         "id": "Q291cnNlCmRzdXZhcm5hamFrYXJ0YWJsdWVncmVlbjoxLjEuNg==",
+         "name": "Suvarna Jakarta GC: Blue and Green"
+      },
+      {
+         "id": "Q291cnNlCmRzdXZhcm5hamFrYXJ0YWdyZWVucmVkOjEuMS41",
+         "name": "Suvarna Jakarta GC: Green and Red"
+      },
+      {
+         "id": "Q291cnNlCmRzdXZhcm5hamFrYXJ0YXJlZGJsdWU6MS4xLjc=",
+         "name": "Suvarna Jakarta GC: Red and Blue"
+      },
+      {
+         "id": "Q291cnNlCmRzd2VldGVuc2NvdmU6NC4xLjk=",
+         "name": "Sweetens Cove GC"
+      },
+      {
+         "id": "Q291cnNlCmR0YWloZWl5bzo0LjUuMQ==",
+         "name": "Taiheiyo Club Gotemba Course"
+      },
+      {
+         "id": "Q291cnNlCmR0YWloZWl5b21pbm9yaToxLjEuMTM=",
+         "name": "Taiheiyo Club Minori Course"
+      },
+      {
+         "id": "Q291cnNlCmR0YXBpb2xhY291cnNlOjEuMS40",
+         "name": "Tapiola GC "
+      },
+      {
+         "id": "Q291cnNlCmR0ZXJuZXNzZWdjYzoxLjEuMw==",
+         "name": "Ternesse Golf & Country Club"
+      },
+      {
+         "id": "Q291cnNlCmRibGFpcmdvd3JpZXJvdXNlbW9udDoxLjEuNA==",
+         "name": "The Blairgowrie Golf Club - Rosemount Course"
+      },
+      {
+         "id": "Q291cnNlCmRraWxsZWFybjoxLjQuNQ==",
+         "name": "The Camellia Course at Killearn Club"
+      },
+      {
+         "id": "Q291cnNlCmR0aGVjYXJkaW5hbDo0LjMuMA==",
+         "name": "The Cardinal at Saint John’s Resort"
+      },
+      {
+         "id": "Q291cnNlCmRjaGF0aGFtaGlsbHM6NC40LjM=",
+         "name": "The Club at Chatham Hills"
+      },
+      {
+         "id": "Q291cnNlCmRvbGRlc3RvbmVzaW5rOjEuMS42",
+         "name": "The Club at Olde Stone - Sinkhole"
+      },
+      {
+         "id": "Q291cnNlCmRzdGV5bmNpdHk6NC4yLjQ=",
+         "name": "The Club at Steyn City"
+      },
+      {
+         "id": "Q291cnNlCmRkdWtlY2x1YmNvdXJzZToxLjIuOQ==",
+         "name": "The Duke Club"
+      },
+      {
+         "id": "Q291cnNlCmRlbHNjbHVidmlsYW1vdXJhOjEuMS40",
+         "name": "The Els Club Vilamoura"
+      },
+      {
+         "id": "Q291cnNlCmR0aGVmaWVsZHNnYzo0LjEuNA==",
+         "name": "The Fields GC"
+      },
+      {
+         "id": "Q291cnNlCmR0aGVncmFuZ2VlYXN0OjQuMS40",
+         "name": "The Grange East"
+      },
+      {
+         "id": "Q291cnNlCmR0aGVncmFuZ2V3ZXN0OjQuMy4z",
+         "name": "The Grange West"
+      },
+      {
+         "id": "Q291cnNlCmR0aGVncm92ZToxLjMuMTY=",
+         "name": "The Grove"
+      },
+      {
+         "id": "Q291cnNlCmR0aGVoYXk6MS4xLjQ=",
+         "name": "The Hay"
+      },
+      {
+         "id": "Q291cnNlCmR0aGVoZWF0aGVyOjEuMi4xMg==",
+         "name": "The Heather at The Highlands - BOYNE Golf"
+      },
+      {
+         "id": "Q291cnNlCmRoaWRlYXdheWR5ZToxLjAuMzM=",
+         "name": "The Hideaway - Pete Dye Course"
+      },
+      {
+         "id": "Q291cnNlCmR0aGVpbnRlcm5hdGlvbmFsOjQuMi4x",
+         "name": "The International"
+      },
+      {
+         "id": "Q291cnNlCmRzcGFuaXNoYmF5OjQuMC4xMQ==",
+         "name": "The Links at Spanish Bay"
+      },
+      {
+         "id": "Q291cnNlCmRtYWRpc29uY2x1YjoxLjMuOQ==",
+         "name": "The Madison Club"
+      },
+      {
+         "id": "Q291cnNlCmRtYW5jaGVzdGVyZ29sZmNsdWI6MS4xLjY=",
+         "name": "The Manchester Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRwZ2Fzd2VkZW5sYWtlczoxLjQuMTY=",
+         "name": "The National - Lakes Course"
+      },
+      {
+         "id": "Q291cnNlCmRwZ2Fzd2VkZW5saW5rczoxLjQuMTk=",
+         "name": "The National - Links Course"
+      },
+      {
+         "id": "Q291cnNlCmR0aGVuYXRpb25hbGJydXNzZWxzOjEuMS4xNA==",
+         "name": "The National Golf Brussels"
+      },
+      {
+         "id": "Q291cnNlCmRub3R0aW5naGFtc2hpcmU6MS4xLjI=",
+         "name": "The Nottinghamshire Championship Course"
+      },
+      {
+         "id": "Q291cnNlCmRvbGRjb3Vyc2V2aWxhbW91cmE6MS4yLjM=",
+         "name": "The Old Course Vilamoura"
+      },
+      {
+         "id": "Q291cnNlCmR0aGVyaWRnZToxLjEuNQ==",
+         "name": "The Ridge Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRyb3lhbG1vbnRyZWFsOjEuMi4y",
+         "name": "The Royal Montreal Golf Club - Blue"
+      },
+      {
+         "id": "Q291cnNlCmRzcHJpbmdoYXZlbjoxLjEuMw==",
+         "name": "The Springhaven Club"
+      },
+      {
+         "id": "Q291cnNlCmR0aGVzdW1taXQ6MS4yLjk=",
+         "name": "The Summit Club"
+      },
+      {
+         "id": "Q291cnNlCmRjcmFuZXZhbGxleToxLjEuNQ==",
+         "name": "The Valley Course at Crane Valley Golf Club "
+      },
+      {
+         "id": "Q291cnNlCmR0aHVtcGVycG9uZDoxLjAuMTM=",
+         "name": "Thumper Pond Resort"
+      },
+      {
+         "id": "Q291cnNlCmR0cGNjb2xvcmFkbzo0LjUuMQ==",
+         "name": "TPC Colorado"
+      },
+      {
+         "id": "Q291cnNlCmR0cmFuYXNnb2xma2x1YmI6MS4zLjM=",
+         "name": "Tranås Golfklubb"
+      },
+      {
+         "id": "Q291cnNlCmR0cmluaXR5Zm9yZXN0OjEuNC4xNg==",
+         "name": "Trinity Forest Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmR0cm91YmFkb3VyOjEuMy43",
+         "name": "Troubadour Golf and Field Club"
+      },
+      {
+         "id": "Q291cnNlCmR0cnVtcGR1YmFpOjEuNC43",
+         "name": "Trump International Dubai"
+      },
+      {
+         "id": "Q291cnNlCmR0dXJuaW5nc3RvbmVhdHVueW90ZTo0LjMuMA==",
+         "name": "Turning Stone Atunyote"
+      },
+      {
+         "id": "Q291cnNlCmR0dXJuaW5nc3RvbmVzaGVuZW5kb2FoOjQuMy4w",
+         "name": "Turning Stone Shenendoah"
+      },
+      {
+         "id": "Q291cnNlCmR1bmlvbmxlYWd1ZWxpYmVydHloaWxsOjEuMy4xMg==",
+         "name": "Union League Liberty Hill"
+      },
+      {
+         "id": "Q291cnNlCmR2YXR0YW5hY2Vhc3Q6MS4yLjI4",
+         "name": "Vattanac Golf Resort - East Course"
+      },
+      {
+         "id": "Q291cnNlCmR2YXR0YW5hY3dlc3Q6MS4yLjI4",
+         "name": "Vattanac Golf Resort - West Course"
+      },
+      {
+         "id": "Q291cnNlCmR3YWNodXNldHQ6MS40Ljk=",
+         "name": "Wachusett CC"
+      },
+      {
+         "id": "Q291cnNlCmR3YXl6YXRhOjEuMi45",
+         "name": "Wayzata C.C."
+      },
+      {
+         "id": "Q291cnNlCmR3ZWJzdGVyOjEuMy43",
+         "name": "Webster Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmR3ZXN0ZXNzZXg6MS4zLjEw",
+         "name": "West Essex Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmRndXRlcnNsb2g6MS4yLjY=",
+         "name": "WGC Gütersloh "
+      },
+      {
+         "id": "Q291cnNlCmR3aGlzdGxlYmVhcjo0LjIuMw==",
+         "name": "Whistle Bear Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmR3aGlzdGxlcjoxLjIuMg==",
+         "name": "Whistler Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmR3aGl0ZWJlYXI6MS4yLjI2",
+         "name": "White Bear Yacht Club"
+      },
+      {
+         "id": "Q291cnNlCmR3aGl0ZXRhaWxyaWRnZToxLjIuMTM=",
+         "name": "Whitetail Ridge "
+      },
+      {
+         "id": "Q291cnNlCmR3b3JjZXN0ZXJjYzo0LjIuMTE=",
+         "name": "Worcester Country Club"
+      },
+      {
+         "id": "Q291cnNlCmR3eWJvc3RvbjoxLjMuMw==",
+         "name": "Wyboston Lakes Resort"
+      },
+      {
+         "id": "Q291cnNlCmR3eWNod29vZGNvdXJzZToxLjMuNQ==",
+         "name": "Wychwood GC"
+      },
+      {
+         "id": "Q291cnNlCmR3eWxpaG9mYmx1cmVkOjEuMi4xMQ==",
+         "name": "Wylihof Golf Course Blue/Red"
+      },
+      {
+         "id": "Q291cnNlCmR3eWxpaG9mcmVkeWVsOjEuMi4xMQ==",
+         "name": "Wylihof Golf Course Red/Yellow"
+      },
+      {
+         "id": "Q291cnNlCmR3eWxpaG9meWVsYmx1OjEuMi43",
+         "name": "Wylihof Golf Course Yellow/Blue"
+      },
+      {
+         "id": "Q291cnNlCmR3eW5kZW1lcmVnb2xkZ3JlZW46MS4yLjI=",
+         "name": "Wyndemere Country Club - Gold/Green"
+      },
+      {
+         "id": "Q291cnNlCmR3eW5kZW1lcmVncmVlbndoaXRlOjEuMi4y",
+         "name": "Wyndemere Country Club - Green/White"
+      },
+      {
+         "id": "Q291cnNlCmR3eW5kZW1lcmV3aGl0ZWdvbGQ6MS4yLjI=",
+         "name": "Wyndemere Country Club - White/Gold"
+      },
+      {
+         "id": "Q291cnNlCmR3b3J0aHNlZToxLjYuOQ==",
+         "name": "Wörthsee"
+      },
+      {
+         "id": "Q291cnNlCmR5b2tvaGFtYWNjd2VzdDo0LjEuMw==",
+         "name": "Yokohama CC - West Course"
+      },
+      {
+         "id": "Q291cnNlCmR6ZWVnZXJzbG9vdGdjOjEuMi41",
+         "name": "Zeegersloot Golf Club"
+      },
+      {
+         "id": "Q291cnNlCmR6d2FydGtvcDoxLjUuMw==",
+         "name": "Zwartkop CC"
+      },
+      {
+         "id": "Q291cnNlCmRha2FnYXJkZW46MS4xLjQ=",
+         "name": "Åkagården Golfklubb"
+      },
+      {
+         "id": "Q291cnNlCmRha2Vyc2JlcmdhZ29sZmNsdWI6MS40LjM=",
+         "name": "Åkersberga Golfklubb"
+      },
+      {
+         "id": "Q291cnNlCmRvc3RlcnN1bmRmcm9zb2NvdXJzZToxLjIuNg==",
+         "name": "Östersund-Frösö Golfklubb"
+      }
+   ]
+}

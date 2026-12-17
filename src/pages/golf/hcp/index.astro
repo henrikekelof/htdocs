@@ -1,0 +1,284 @@
+---
+import Golf from '../../../templates/Golf.astro';
+---
+
+<Golf
+   indexing={false}
+   title="Handicapkalkylator"
+   frontmatter={{
+      title: 'Handicapkalkylator',
+      description: 'Beräkna spelhandicap och justerad spelhandicap enligt WHS.',
+   }}
+   url="/golf/hcp/"
+>
+   <div
+      class="handicap-calculator"
+      lang="sv"
+      data-handicap-calculator
+      data-game-format-calculator
+   >
+      <div class="accordion" id="hcpAccordion">
+         <section class="accordion-item">
+            <h2 class="accordion-header" id="hcpCourseHeading">
+               <button
+                  class="accordion-button"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#hcpCoursePanel"
+                  aria-expanded="true"
+                  aria-controls="hcpCoursePanel"
+               >
+                  <span class="handicap-calculator__heading-text">Bana</span>
+                  <span
+                     class="handicap-calculator__heading-summary"
+                     data-accordion-summary="course"
+                  >
+                     Manuell inmatning
+                  </span>
+               </button>
+            </h2>
+
+            <div
+               id="hcpCoursePanel"
+               class="accordion-collapse collapse show"
+               aria-labelledby="hcpCourseHeading"
+               data-bs-parent="#hcpAccordion"
+            >
+               <div class="accordion-body">
+                  <div class="row g-2 align-items-end my-3">
+                     <label class="col-sm-6 form-label">
+                        Bana
+                        <select class="form-select mt-1" data-hcp-course
+                        ></select>
+                     </label>
+
+                     <label class="col-sm-6 form-label">
+                        Tee
+                        <select class="form-select mt-1" data-hcp-tee disabled>
+                           <option>Välj bana först</option>
+                        </select>
+                     </label>
+
+                     <label class="col-sm-4 form-label">
+                        Course Rating
+                        <input
+                           class="form-control mt-1"
+                           type="number"
+                           inputmode="decimal"
+                           step="0.1"
+                           data-hcp-course-rating
+                           value="69.1"
+                        />
+                     </label>
+
+                     <label class="col-sm-4 form-label">
+                        Slope Rating
+                        <input
+                           class="form-control mt-1"
+                           type="number"
+                           inputmode="numeric"
+                           step="1"
+                           data-hcp-slope-rating
+                           value="123"
+                        />
+                     </label>
+
+                     <label class="col-sm-4 form-label">
+                        Par
+                        <input
+                           class="form-control mt-1"
+                           type="number"
+                           inputmode="numeric"
+                           step="1"
+                           data-hcp-par
+                           value="70"
+                        />
+                     </label>
+                  </div>
+
+                  <p class="handicap-calculator__source">
+                     <a data-hcp-source href="#" hidden>Källa</a>
+                  </p>
+               </div>
+            </div>
+         </section>
+
+         <section class="accordion-item">
+            <h2 class="accordion-header" id="hcpCalculationHeading">
+               <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#hcpCalculationPanel"
+                  aria-expanded="false"
+                  aria-controls="hcpCalculationPanel"
+               >
+                  <span class="handicap-calculator__heading-text">
+                     HCP-beräkning
+                  </span>
+                  <span
+                     class="handicap-calculator__heading-summary"
+                     data-accordion-summary="calculation"
+                  >
+                     Ange exakt handicap
+                  </span>
+               </button>
+            </h2>
+
+            <div
+               id="hcpCalculationPanel"
+               class="accordion-collapse collapse"
+               aria-labelledby="hcpCalculationHeading"
+               data-bs-parent="#hcpAccordion"
+            >
+               <div class="accordion-body">
+                  <div class="row g-2 mb-4">
+                     <div class="col-sm-12">
+                        <label class="handicap-calculator__format form-label">
+                           Välj spelform
+                           <select class="form-select mt-1" data-game-format
+                           ></select>
+                        </label>
+                     </div>
+                  </div>
+
+                  <label
+                     class="handicap-calculator__format form-label mb-3"
+                     data-game-custom-allowance-field
+                     hidden
+                  >
+                     Egen handicaptilldelning (%)
+                     <input
+                        class="form-control mt-1"
+                        type="number"
+                        inputmode="numeric"
+                        min="0"
+                        max="100"
+                        step="5"
+                        value="100"
+                        data-game-custom-allowance
+                     />
+                  </label>
+
+                  <div class="handicap-calculator__players" data-game-players>
+                     {
+                        [1, 2].map((team) => (
+                           <fieldset
+                              class="handicap-calculator__team"
+                              data-game-team
+                           >
+                              <legend data-game-team-label>Lag {team}</legend>
+                              {[1, 2].map((slot) => {
+                                 const player = (team - 1) * 2 + slot;
+
+                                 const playerName = `Spelare ${String.fromCharCode(
+                                    64 + player
+                                 )}`;
+                                 const playerHandicap = (player * 5).toFixed(1);
+
+                                 return (
+                                    <div
+                                       class="handicap-calculator__player mb-2"
+                                       data-game-player
+                                    >
+                                       <div class="row g-2">
+                                          <div class="col-sm-8">
+                                             <label class="form-label">
+                                                Spelare
+                                                <input
+                                                   class="form-control mt-1"
+                                                   type="text"
+                                                   value={playerName}
+                                                   autocomplete="off"
+                                                   data-game-name
+                                                />
+                                             </label>
+                                          </div>
+                                          <div class="col-sm-4">
+                                             <label class="form-label">
+                                                Hcp
+                                                <input
+                                                   class="form-control mt-1"
+                                                   type="text"
+                                                   inputmode="decimal"
+                                                   value={playerHandicap}
+                                                   autocomplete="off"
+                                                   data-game-handicap
+                                                />
+                                             </label>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 );
+                              })}
+                           </fieldset>
+                        ))
+                     }
+                  </div>
+
+                  <aside
+                     class="handicap-calculator__result mt-3 p-2 border rounded text-bg-light"
+                     data-game-result
+                  >
+                     <div data-game-summary></div>
+
+                     <div
+                        class="handicap-calculator__table-wrap table-responsive"
+                        data-game-table
+                        hidden
+                     >
+                        <h3
+                           class="handicap-calculator__table-title"
+                           data-game-table-title
+                        >
+                           Resultat
+                        </h3>
+                        <table class="table table-sm">
+                           <thead>
+                              <tr>
+                                 <th>Spelare</th>
+                                 <th data-game-team-heading hidden>Lag</th>
+                                 <th>Exakt</th>
+                                 <th>Slag</th>
+                                 <th>Tilld.</th>
+                                 <th data-game-unrounded>Oavr.</th>
+                                 <th data-game-rounded>Just.</th>
+                              </tr>
+                           </thead>
+                           <tbody data-game-result-rows></tbody>
+                        </table>
+                     </div>
+
+                     <dl class="handicap-calculator__legend">
+                        <div>
+                           <dt>Exakt</dt>
+                           <dd>Exakt handicap</dd>
+                        </div>
+                        <div>
+                           <dt>Slag</dt>
+                           <dd>Spelhandicap enligt slopetabell</dd>
+                        </div>
+                        <div>
+                           <dt>Tilld.</dt>
+                           <dd>Handicaptilldelning</dd>
+                        </div>
+                        <div data-game-unrounded>
+                           <dt>Oavr.</dt>
+                           <dd>Oavrundad justerad spelhandicap</dd>
+                        </div>
+                        <div data-game-rounded>
+                           <dt>Just.</dt>
+                           <dd>Justerad spelhandicap efter avrundning</dd>
+                        </div>
+                     </dl>
+                  </aside>
+               </div>
+            </div>
+         </section>
+      </div>
+   </div>
+
+   <script src="../../../assets/js/golf/golf-handicap-calculator.js"></script>
+   <script src="../../../assets/js/golf/golf-game-format-calculator.js"
+   ></script>
+</Golf>

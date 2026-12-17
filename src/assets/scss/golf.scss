@@ -103,4 +103,377 @@
       transform: translate(-50%, -50%);
       border: 2px solid currentColor;
    }
+
+   .handicap-calculator [hidden] {
+      display: none !important;
+   }
+
+   .handicap-calculator .accordion-header {
+      margin: 0;
+   }
+
+   .handicap-calculator__heading-text,
+   .handicap-calculator__heading-summary {
+      min-width: 0;
+   }
+
+   .handicap-calculator__heading-text {
+      flex: 0 0 auto;
+      margin-right: 1rem;
+      font-family: var(--doc-heading-font);
+      font-weight: 700;
+   }
+
+   .handicap-calculator__heading-summary {
+      overflow: hidden;
+      flex: 1 1 auto;
+      color: var(--bs-secondary-color);
+      font-size: 0.9em;
+      font-weight: 400;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+   }
+
+   .handicap-calculator .form-label {
+      font-weight: 600;
+   }
+
+   .handicap-calculator__team {
+      min-width: 0;
+      margin: 0;
+      padding: 0;
+      border: 0;
+   }
+
+   .handicap-calculator__team legend {
+      display: none;
+   }
+
+   .handicap-calculator__players--teams {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+   }
+
+   .handicap-calculator__players--teams .handicap-calculator__team {
+      display: grid;
+      gap: 1rem;
+      padding: 1rem;
+      border: 1px solid var(--bs-border-color);
+      border-radius: 0.5rem;
+   }
+
+   .handicap-calculator__players--teams .handicap-calculator__team legend {
+      display: block;
+      float: none;
+      width: auto;
+      margin: 0;
+      padding: 0;
+      font-family: var(--doc-heading-font);
+      font-weight: 600;
+   }
+
+   .handicap-calculator__source {
+      margin: -0.5rem 0 1rem;
+      font-size: 0.875em;
+   }
+
+   .handicap-calculator__format {
+      max-width: 28rem;
+   }
+
+   .handicap-calculator__result {
+      display: block;
+      font-size: 1rem;
+      line-height: 1.4;
+   }
+
+   .handicap-calculator__summary {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      align-items: end;
+      margin-bottom: 1rem;
+   }
+
+   .handicap-calculator__summary-metric {
+      display: grid;
+      gap: 0.15rem;
+   }
+
+   .handicap-calculator__summary-metric span {
+      color: var(--bs-secondary-color);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+   }
+
+   .handicap-calculator__summary-metric strong {
+      font-family: Grandstander;
+      font-size: 2rem;
+      line-height: 1;
+   }
+
+   .handicap-calculator__summary p {
+      margin: 0;
+      color: var(--bs-secondary-color);
+      font-size: 0.95rem;
+   }
+
+   .handicap-calculator__table-wrap {
+      margin-top: 0.75rem;
+   }
+
+   .handicap-calculator__table-title {
+      margin: 0 0 0.35rem;
+      font-family: var(--doc-heading-font);
+      font-size: 1rem;
+      font-weight: 700;
+   }
+
+   .handicap-calculator__table-wrap table {
+      margin: 0;
+      vertical-align: middle;
+   }
+
+   .handicap-calculator__table-wrap th,
+   .handicap-calculator__table-wrap td {
+      font-size: 0.95rem;
+      white-space: nowrap;
+   }
+
+   .handicap-calculator__legend {
+      color: var(--bs-secondary-color);
+      font-size: 0.85rem;
+   }
+
+   .handicap-calculator__legend div {
+      display: flex;
+      gap: 0.35rem;
+      min-width: 0;
+   }
+
+   .handicap-calculator__legend dt {
+      flex: 0 0 auto;
+      font-weight: 700;
+   }
+
+   .handicap-calculator__legend dd {
+      margin: 0;
+   }
+
+   @media (max-width: 700px) {
+      .handicap-calculator__players--teams {
+         grid-template-columns: 1fr;
+      }
+   }
+
+   .trackman-courses {
+      display: grid;
+      gap: 1.5rem;
+   }
+
+   .trackman-courses__intro {
+      display: grid;
+      gap: 1rem;
+   }
+
+   .trackman-courses__intro p {
+      margin: 0;
+   }
+
+   .trackman-courses__stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.75rem;
+      margin: 0;
+   }
+
+   .trackman-courses__stats div {
+      min-width: 0;
+      padding: 0.85rem;
+      border: 1px solid var(--bs-border-color);
+      border-radius: 0.5rem;
+      background: var(--bs-tertiary-bg);
+   }
+
+   .trackman-courses__stats dt,
+   .trackman-course-card__facts dt {
+      color: var(--bs-secondary-color);
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+   }
+
+   .trackman-courses__stats dd {
+      margin: 0.2rem 0 0;
+      font-family: var(--doc-heading-font);
+      font-size: 1.25rem;
+      font-weight: 700;
+      line-height: 1.15;
+   }
+
+   .trackman-courses__source,
+   .trackman-courses__result {
+      color: var(--bs-secondary-color);
+      font-size: 0.9rem;
+   }
+
+   .trackman-courses__controls {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) repeat(4, minmax(0, 1fr));
+      gap: 0.75rem;
+      align-items: end;
+      padding: 1rem;
+      border: 1px solid var(--bs-border-color);
+      border-radius: 0.5rem;
+      background: var(--bs-body-bg);
+   }
+
+   .trackman-courses__controls .form-label {
+      margin: 0;
+      font-weight: 600;
+   }
+
+   .trackman-course-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+      gap: 1rem;
+      align-items: stretch;
+   }
+
+   .trackman-course-card {
+      display: grid;
+      grid-template-rows: auto 1fr;
+      overflow: hidden;
+      min-width: 0;
+      border: 1px solid var(--bs-border-color);
+      border-radius: 0.5rem;
+      background: var(--bs-body-bg);
+   }
+
+   .trackman-course-card[hidden] {
+      display: none;
+   }
+
+   .trackman-course-card__image {
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: var(--bs-tertiary-bg);
+   }
+
+   .trackman-course-card__image img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+   }
+
+   .trackman-course-card__body {
+      display: grid;
+      align-content: start;
+      gap: 0.75rem;
+      padding: 1rem;
+   }
+
+   .trackman-course-card__heading {
+      display: flex;
+      gap: 0.5rem;
+      align-items: start;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      min-width: 0;
+   }
+
+   .trackman-course-card h2 {
+      margin: 0;
+      font-size: 1.15rem;
+      line-height: 1.2;
+   }
+
+   .trackman-course-card__status {
+      flex: 0 0 auto;
+      padding: 0.25rem 0.45rem;
+      border: 1px solid var(--bs-border-color);
+      border-radius: 999px;
+      color: var(--bs-secondary-color);
+      font-size: 0.72rem;
+      font-weight: 700;
+      line-height: 1;
+      text-transform: uppercase;
+   }
+
+   .trackman-course-card__status--played {
+      color: var(--bs-success-text-emphasis);
+      background: var(--bs-success-bg-subtle);
+      border-color: var(--bs-success-border-subtle);
+   }
+
+   .trackman-course-card p {
+      margin: 0;
+      color: var(--bs-secondary-color);
+      font-size: 0.95rem;
+   }
+
+   .trackman-course-card__facts {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.65rem;
+      margin: 0;
+   }
+
+   .trackman-course-card__facts div {
+      min-width: 0;
+   }
+
+   .trackman-course-card__facts dd {
+      margin: 0.1rem 0 0;
+      font-weight: 700;
+      line-height: 1.2;
+   }
+
+   .trackman-course-card__tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+   }
+
+   .trackman-course-card__tags li {
+      padding: 0.2rem 0.45rem;
+      border: 1px solid var(--bs-border-color);
+      border-radius: 999px;
+      color: var(--bs-secondary-color);
+      font-size: 0.78rem;
+      font-weight: 700;
+      line-height: 1.1;
+   }
+
+   .trackman-courses__empty {
+      padding: 2rem;
+      border: 1px dashed var(--bs-border-color);
+      border-radius: 0.5rem;
+      color: var(--bs-secondary-color);
+      text-align: center;
+   }
+
+   @media (max-width: 900px) {
+      .trackman-courses__stats {
+         grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .trackman-courses__controls {
+         grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+   }
+
+   @media (max-width: 700px) {
+      .trackman-courses__stats,
+      .trackman-courses__controls {
+         grid-template-columns: 1fr;
+      }
+   }
 }

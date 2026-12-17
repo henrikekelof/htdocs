@@ -20,27 +20,27 @@
       }
    }
 
-   ol,
-   ul {
+   .doc-list,
+   :is(ol, ul):not([class]) {
       margin: 1em 0 2em;
       padding: 0 0 0 1.5em;
+
+      &:is(ul) {
+         list-style-type: square;
+      }
 
       :is(ol, ul) {
          margin-block-start: 0;
          margin-block-end: 0;
       }
-   }
 
-   ul {
-      list-style-type: square;
-   }
+      > li {
+         margin: 0.5em 0;
+         padding: 0;
 
-   li {
-      margin: 0.5em 0;
-      padding: 0;
-
-      > p {
-         margin: 0;
+         > p {
+            margin: 0;
+         }
       }
    }
 

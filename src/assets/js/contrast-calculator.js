@@ -1,6 +1,6 @@
 // Calculate Color Contrast
 
-import { hslToHex } from './contrast-calculator-utils.js';
+import { hslToHex } from './utils/color-utils.js';
 import Color from 'colorjs.io';
 
 ((doc, docEl) => {
@@ -76,7 +76,9 @@ import Color from 'colorjs.io';
       let color;
       try {
          color = new Color(val).to('hsl');
-      } catch (e) {}
+      } catch {
+         return;
+      }
 
       if (color) {
          docEl.style.setProperty(`--sample-${what}`, color.toString());
@@ -107,7 +109,9 @@ import Color from 'colorjs.io';
          } else {
             color = color.to('hsl');
          }
-      } catch (e) {}
+      } catch {
+         return;
+      }
 
       if (color) {
          docEl.style.setProperty(`--sample-${what}`, color.toString());
